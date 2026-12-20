@@ -1,0 +1,11 @@
+{
+  "title": "Muhammad Adnan | Organic LinkedIn & X Growth",
+  "description": "Muhammad Adnan helps founders and brands grow on LinkedIn and X without bots. Review case studies and request a profile and content audit on WhatsApp.",
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
